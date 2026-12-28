@@ -9,8 +9,7 @@ const removeFromArray = function(arr, ...remove) {
                     }
                 }
         if (!match) {
-            clean.push(arr[i]);
-            
+            clean.push(arr[i]); 
         }
     }
     return clean;
